@@ -1,0 +1,183 @@
+/* ——————————————————————————————— */
+/* 📱 TABLETTE — max-width: 900px */
+/* ——————————————————————————————— */
+@media (max-width: 900px) {
+
+    /* Sections générales */
+    section {
+        padding: 60px 5%;
+    }
+
+    /* Titres */
+    .title {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    /* HEADER */
+    .header_right {
+        gap: 30px;
+    }
+
+    .header_menu {
+        gap: 20px;
+    }
+
+    /* HOME */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        gap: 40px;
+    }
+
+    .home__left,
+    .home__right {
+        width: 100%;
+    }
+
+    .home__right img {
+        height: 350px;
+    }
+
+    /* PRODUITS VEDETTES */
+    .products-container {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .product {
+        width: 45%;
+    }
+
+    /* BEST SALES */
+    .best-sales__product {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+    }
+
+    /* ABOUT */
+    .about-history {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text,
+    .about-image {
+        width: 100%;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* TEAM */
+    .team-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* CONTACT */
+    .contact_container {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .contact_info,
+    .contact_form {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    /* SERVICES */
+    .alignement {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .product-service {
+        width: 45%;
+    }
+
+    .category-banner img {
+        height: 250px;
+    }
+
+    /* FOOTER */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+}
+
+/* ——————————————————————————————— */
+/* 📱📱 TÉLÉPHONE — max-width: 600px */
+/* ——————————————————————————————— */
+@media (max-width: 600px) {
+
+    section {
+        padding: 40px 5%;
+    }
+
+    .title {
+        font-size: 26px;
+    }
+
+    /* HEADER */
+    .header_menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* HOME */
+    .home__right img {
+        height: 250px;
+    }
+
+    .home__button button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    /* PRODUITS VEDETTES */
+    .product {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* ABOUT */
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CONTACT */
+    .contact_form,
+    .contact_info {
+        max-width: 350px;
+    }
+
+    .hours th,
+    .hours td {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    /* SERVICES */
+    .product-service {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .category-banner img {
+        height: 200px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 50px 5%;
+    }
+}
