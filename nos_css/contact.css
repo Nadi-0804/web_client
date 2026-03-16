@@ -1,3 +1,14 @@
+/* header */
+@font-face {
+    font-family: "Stay Classy";
+    src: url(Thick\ Black.otf),url(Thick\ Black\ Ttf.ttf);
+}
+.header_logo{
+    font-family:Stay classy , sans-serif ;
+    text-align: center;
+    font-size: 30px;
+
+}
 * {
     margin: 0;
     padding: 0;
