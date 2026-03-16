@@ -71,6 +71,7 @@
 /* BARRE DE CATEGORIES */
 .categories {
     padding: 15px;
+    margin-top: 10px;
     background: antiquewhite;
     display: flex;
     justify-content: center;
