@@ -1,6 +1,6 @@
-/* ——————————————————————————————— */
-/* 📱 TABLETTE — max-width: 900px */
-/* ——————————————————————————————— */
+
+/*  TABLETTE — max-width: 900px */
+
 @media (max-width: 900px) {
 .header_right {
         gap: 30px;
@@ -127,9 +127,9 @@
     }
 }
 
-/* ——————————————————————————————— */
-/* 📱📱 TÉLÉPHONE — max-width: 600px */
-/* ——————————————————————————————— */
+
+/* TÉLÉPHONE — max-width: 600px */
+
 @media (max-width: 600px) {
  header {
         flex-direction: column;
