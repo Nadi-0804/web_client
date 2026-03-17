@@ -238,6 +238,10 @@ p {
 .value-photo {
     text-align: center;
 }
+.section-title {
+    position: absolute;
+    left: -9999px;
+}
 
 .value-photo img {
     width: 100%;

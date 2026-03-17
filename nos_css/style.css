@@ -178,7 +178,16 @@ p {
     transition: 0.3s ease-out;
     overflow: hidden;
     width: 0%;
+    border-left: 1px solid #5e493a;
 }
+
+/* OUVERTURE quand on clique */
+.open-citation:focus + .home_about-us,
+.open-citation:active + .home_about-us {
+    width: 52%;
+}
+
+
 
 .home_about-us img {
     height: 400px;
